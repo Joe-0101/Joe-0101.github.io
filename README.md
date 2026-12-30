@@ -1,26 +1,3 @@
 This is my website with my projects and socials on it
 
-Düd, düd
-Stream deck
-Analyzer
-Fuckin', moderator stands
-Sound filter
-Six monitors
-Pedals
-Drums
-Um, uh, gaming guitar
-Controllers
-Six CONSOOLLESS
-Ten computers
-Bunch of fuckin' wires
-Sound pads
-Speakers
-Antenna
-Satellite
-Dog
-Dog cam
-Cat cam
-Cat tree
-Cat this
-And a bunch of dogshit düd, right
-They'll-they're ready to fuckin' analyze NA-NASA's landing speeds, 
+15 MINUTE DELAY? AND THEN WHAT?? THEN WHAT? I TALK TO MYSELF, LIKE SOME CRAZY...R- COMPLETE IDIOT? HEY GUYS THANK- HEY GUYS THANKS FOR THE SUB MAN, O-o-Y-O-OH WAIT ARE YOU - YOU'RE TWELVE? OH O YOU HAVE A BEARD NOW? THAT'S FANTASTIC DODE-DODE, TH-THE VIEWERS WILL GROW UP, HAVE CHILDREN, GO TO COLLEGE, GRADUATE, GET MARRIED, GET SIX KIDS, DIE, COME BACK TO LIFE, GET REEZZED, THEN I'LL STILL FU- SHAAA-D-DUDE THIS CHAT IS SO Fukin- retarded dude i can't fucking listen to them anymore dude, FIFTEEN MINUTES DELAY? PLEASE DOODE STOP SMOKING CUHRACK. FIFTEEN MINUTES??
