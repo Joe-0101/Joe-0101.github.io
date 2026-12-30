@@ -25,7 +25,7 @@ body::before {
     width: 100vw;
     height: 100vh;
     z-index: 0;
-    background: radial-gradient(ellipse at center, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.7) 100%), url('Shot1.jpeg');
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.7) 100%), url('images/Shot1.jpeg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
